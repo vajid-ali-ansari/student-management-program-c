@@ -7,12 +7,12 @@
 ### 🛠️ Tech Stack
 - **Languages**: C, Python (Learning)
 - **Tools**: Git, VS Code, Code::Blocks
-- **Interests**: Game Dev, System Programming, YouTube Content Creation
-
+- **Interests**: Game Dev, System Programming, 
 ### 📂 Featured Projects
-- **[Student Management System](https://github.com/vajid-ali-ansari/student-management-c)**  
+- **[Student Management System](https://github.com/vajid-ali-ansari/student-management-program-c)**  
   A file-handling based C project to manage student records with full CRUD operations.
 
 ### 📈 GitHub Stats
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=vajid-ali-ansari&show_icons=true&theme=radical)
+
 
